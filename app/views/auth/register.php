@@ -1,5 +1,4 @@
 <?php
-function e($v){ return htmlspecialchars($v ?? '', ENT_QUOTES, 'UTF-8'); }
 function cls_invalid($errors, $field){ return ($errors[$field] ?? '') !== '' ? 'is-invalid' : ''; }
 ?>
 <!DOCTYPE html>
@@ -7,7 +6,7 @@ function cls_invalid($errors, $field){ return ($errors[$field] ?? '') !== '' ? '
 <head>
   <meta charset="UTF-8">
   <title>Inscription</title>
-  <link rel="stylesheet" href="/flight-mvc-validation-skeleton/public/css/bootstrap.min.css">
+  <link rel="stylesheet" href="/css/bootstrap.min.css">
 </head>
 <body class="bg-light">
 <div class="container mt-5">
